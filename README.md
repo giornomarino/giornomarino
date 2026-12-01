@@ -13,4 +13,4 @@ I make small Mac and Windows tools — building & sharing.
 | [Clash for Research](https://github.com/giornomarino/clash-for-research) | 面向科研的代理客户端 · Proxy client for research |
 | [NetMedic · 网络代理急救箱](https://github.com/giornomarino/netmedic) | 代理、虚拟网卡与 DNS 一键诊断修复 · One-click proxy, TUN & DNS diagnostics |
 | [分流检查 · Proxy Routing](https://github.com/giornomarino/proxy-routing) | 查看和切换代理分流 · Inspect and switch proxy routing |
-| [Pixel Pet](https://github.com/giornomarino/pixel-pets/releases/latest)（[macOS](https://github.com/giornomarino/pixel-pet-macos) · [Windows](https://github.com/giornomarino/pixel-pet-windows)） | 桌面像素宠物 · A pixel pet for your desktop |
+| [Pixel Pets](https://github.com/giornomarino/pixel-pets) | 桌面像素宠物 · A pixel pet for your desktop |
